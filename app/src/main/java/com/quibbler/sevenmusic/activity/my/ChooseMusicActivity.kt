@@ -187,6 +187,7 @@ fun run() {
               * @return the result of the operation
               */
 fun onBackPressed() {
+    Log.d("ChooseMusic", "onBackPressed() called")
         super.onBackPressed()
         if (isChoose) {
             val resultIntent = getIntent()
