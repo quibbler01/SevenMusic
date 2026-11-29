@@ -15,6 +15,7 @@ import androidx.fragment.app.FragmentPagerAdapter
  * CreateDate:     2019/10/9 20:45
  */
 class MainAdapter(fm: FragmentManager, mFragments: ArrayList<Fragment>) : FragmentPagerAdapter(fm) {
+ // TODO: Add proper error handling for edge cases
     /**
      * 保存my、found、mv的Fragment集合实例
      */

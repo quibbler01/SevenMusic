@@ -11,6 +11,7 @@ import android.view.MotionEvent
 import android.view.View
 import android.widget.LinearLayout
 import com.quibbler.sevenmusic.interfaces.ScrollScreenInterface
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.view
@@ -124,6 +125,7 @@ class LockScreenUnderView : LinearLayout {
     }
 
     fun reset() {
+        Log.d("LockScreenUnderView", "reset() called")
         getBackground().setAlpha(255)
     }
 }
