@@ -1,1 +1,4 @@
-chore: optimize ProGuard keep rules
+chore: update project documentation
+
+- add debug logging in SettingPlayQualityActivity.kt
+- README.md

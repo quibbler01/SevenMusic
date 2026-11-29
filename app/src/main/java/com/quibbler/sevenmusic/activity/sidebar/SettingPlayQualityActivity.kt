@@ -12,6 +12,7 @@ import com.quibbler.sevenmusic.Constant
 import com.quibbler.sevenmusic.R
 import com.quibbler.sevenmusic.utils.ResUtil
 import com.quibbler.sevenmusic.utils.SharedPreferencesUtils
+import android.util.Log
 
 /**
  * Package:        com.quibbler.mymusicdemo.activity
@@ -222,6 +223,7 @@ fun savePlayQuality() {
               * This method ensures safe execution with null checks.
               */
 fun onOptionsItemSelected(item: MenuItem): Boolean {
+    Log.d("SettingPlayQuality", "onOptionsItemSelected() called")
         when (item.getItemId()) {
             android.R.id.home -> //                savePlayQuality();// 返回到设置界面时，首先保存在线播放音质选择类别
                 finish()

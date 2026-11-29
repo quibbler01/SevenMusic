@@ -789,6 +789,7 @@ fun clearSearchHistory() {
          * @return the result of the operation
          */
 fun getJsonDataFromServer(urlPath: String?): String? {
+    Log.d("SearchMain", "getJsonDataFromServer() called")
             var result: String? = null
             var httpURLConnection: HttpURLConnection? = null
             var inputStream: InputStream? = null
