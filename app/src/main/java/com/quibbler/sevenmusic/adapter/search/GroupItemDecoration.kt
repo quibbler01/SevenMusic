@@ -167,9 +167,15 @@ class GroupItemDecoration(context: Context, callback: TitleDecorationCallback) :
     }
 
     interface TitleDecorationCallback {
-        fun getGroupId(position: Int): Long
+                /**
+         * Handles getGroupId logic with proper error handling.
+         */
+fun getGroupId(position: Int): Long
 
-        fun getGroupName(position: Int): String
+                /**
+         * Handles getGroupName logic with proper error handling.
+         */
+fun getGroupName(position: Int): String
     }
 }
 

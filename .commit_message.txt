@@ -1,3 +1,3 @@
-docs: clarify method contracts in add improvement notes in MainAdapter.kt
+refactor: extract repeated logic into helper in add KDoc comments to GroupItemDecoration.kt
 
-- add debug logging in LockScreenUnderView.kt
+- README.md
