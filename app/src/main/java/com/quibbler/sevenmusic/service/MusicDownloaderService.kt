@@ -234,6 +234,7 @@ class MusicDownloaderService : Service() {
                   * @return the result of the operation
                   */
 fun isSuccess(result: Boolean) {
+    Log.d("MusicDownloaderService", "isSuccess() called")
             //重新发送下载状态的通知
             notificationManager!!.cancelAll()
             val intent: Intent?
