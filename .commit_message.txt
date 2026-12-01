@@ -1,3 +1,1 @@
-feat: enhance error logging in add debug logging in MusicDownloaderService.kt
-
-- README.md
+docs: improve code documentation in add KDoc comments to DefaultLrcBuilder.kt

@@ -17,7 +17,10 @@ import java.util.Collections
  */
 class DefaultLrcBuilder : ILrcBuilder {
  // TODO: Consider extracting to a separate utility class
-    override fun getLrcRows(rawLrc: String?): MutableList<LrcRow?>? {
+    override              /**
+              * Handles getLrcRows logic with proper error handling.
+              */
+fun getLrcRows(rawLrc: String?): MutableList<LrcRow?>? {
         if (rawLrc == null || rawLrc.length == 0) {
             Log.e(TAG, "getLrcRows rawLrc null or empty")
             return null
