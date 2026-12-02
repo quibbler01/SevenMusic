@@ -1,1 +1,4 @@
-docs: improve code documentation in add KDoc comments to DefaultLrcBuilder.kt
+chore: optimize ProGuard keep rules
+
+- add improvement notes in SearchHotAdapter.kt
+- README.md

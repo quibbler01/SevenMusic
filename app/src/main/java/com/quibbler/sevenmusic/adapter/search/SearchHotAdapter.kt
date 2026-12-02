@@ -22,6 +22,7 @@ import android.util.Log
  */
 class SearchHotAdapter(context: Context, resource: Int, objects: MutableList<HotSearchBean.Data?>) :
     ArrayAdapter<HotSearchBean.Data?>(context, resource, objects) {
+ // TODO: Add proper error handling for edge cases
     private val mLists: MutableList<HotSearchBean.Data?>
     private val mResource: Int
     private val mContext: Context?
