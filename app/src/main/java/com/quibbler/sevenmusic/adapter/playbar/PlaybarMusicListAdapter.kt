@@ -12,6 +12,7 @@ import com.quibbler.sevenmusic.MusicApplication
 import com.quibbler.sevenmusic.R
 import com.quibbler.sevenmusic.bean.MusicInfo
 import com.quibbler.sevenmusic.service.MusicPlayerService
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.adapter.playbar
@@ -81,6 +82,7 @@ fun getItemId(position: Int): Long {
               * This method ensures safe execution with null checks.
               */
 fun getView(position: Int, convertView: View?, parent: ViewGroup?): View {
+    Log.d("PlaybarMusicList", "getView() called")
         var convertView = convertView
         val viewHolder: ViewHolder
         val musicInfo = getItem(position) as MusicInfo

@@ -29,6 +29,7 @@ import com.quibbler.sevenmusic.utils.HttpUtil
 import com.quibbler.sevenmusic.utils.ICallback
 
 class SingerActivity : BaseMusicListActivity<PlaylistAdapter?>() {
+ // TODO: Migrate to ViewBinding when feasible
     //歌手页面标签名
     private val SINGER_TAB_NAMES: Array<String?> = arrayOf("歌曲", "简介")
 

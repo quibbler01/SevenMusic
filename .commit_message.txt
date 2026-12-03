@@ -1,4 +1,4 @@
-chore: optimize ProGuard keep rules
+chore: update Gradle dependency versions
 
-- add improvement notes in SearchHotAdapter.kt
+- add debug logging in PlaybarMusicListAdapter.kt
 - README.md
