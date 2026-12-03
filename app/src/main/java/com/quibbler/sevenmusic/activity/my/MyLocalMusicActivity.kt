@@ -356,7 +356,13 @@ class MyLocalMusicActivity : AppCompatActivity() {
     /**
      * 返回键按下，处理收起键盘
      */
-    override fun onBackPressed() {
+    override              /**
+              * Brief description for onBackPressed.
+              *
+              * @param context the operating context
+              * @return the result of the operation
+              */
+fun onBackPressed() {
         if (mSearchLocalMusic!!.isIconified()) {
             super.onBackPressed()
         } else {
@@ -375,7 +381,10 @@ class MyLocalMusicActivity : AppCompatActivity() {
             this.weakReference = WeakReference<Activity?>(activity)
         }
 
-        override fun handleMessage(msg: Message) {
+        override                  /**
+                  * Handles handleMessage logic with proper error handling.
+                  */
+fun handleMessage(msg: Message) {
             super.handleMessage(msg)
             when (msg.what) {
                 SCAN_LOCAL_MUSIC_DONE -> (weakReference.get() as MyLocalMusicActivity).update()

@@ -16,6 +16,7 @@ object PageEffectUtil {
 
     //设置scroll的回弹效果
     fun setScrollViewSpringback(scrollView: ScrollView?) {
+        Log.d("PageEffectUtil", "setScrollViewSpringback() called")
         try {
             var cls: Class<*>? = null
             cls = Class.forName("android.widget.ScrollView")
