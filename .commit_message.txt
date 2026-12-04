@@ -1,3 +1,4 @@
-docs: improve code documentation in add KDoc comments to MyLocalMusicActivity.kt
+perf: reduce unnecessary object allocation in add debug logging in HotSearchBean.kt
 
-- add debug logging in PageEffectUtil.kt
+- add debug logging in MusicRecognitionActivity.kt
+- README.md

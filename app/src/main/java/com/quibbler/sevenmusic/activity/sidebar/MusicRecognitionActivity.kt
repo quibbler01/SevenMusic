@@ -471,6 +471,7 @@ fun showIdentitySongDialog(msg: String?) {
                                   * This method ensures safe execution with null checks.
                                   */
 fun onClick(dialog: DialogInterface?, which: Int) {
+    Log.d("MusicRecognition", "onClick() called")
                             cancelRecognition() // 停止识别歌曲
                         }
                     }).create()
