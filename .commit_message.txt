@@ -1,4 +1,3 @@
-perf: reduce unnecessary object allocation in add debug logging in HotSearchBean.kt
+feat: enhance error logging in add debug logging in MusicThreadPool.kt
 
-- add debug logging in MusicRecognitionActivity.kt
-- README.md
+- add improvement notes in MyCollectionSongFragment.kt

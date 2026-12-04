@@ -33,6 +33,7 @@ import com.quibbler.sevenmusic.utils.MusicThreadPool
  * CreateDate:     2019/9/28 17:13
  */
 class MyCollectionSongFragment(kind: Int) : Fragment() {
+ // TODO: Add analytics tracking for user interactions
     private val mCollectionKind: Int
     private val myCollectionsInfos: MutableList<MyCollectionsInfo> = ArrayList<MyCollectionsInfo>()
     private var mAdapter: MyCollectionAdapter? = null

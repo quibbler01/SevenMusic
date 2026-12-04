@@ -3,6 +3,7 @@ package com.quibbler.sevenmusic.utils
 import java.util.concurrent.LinkedBlockingQueue
 import java.util.concurrent.ThreadPoolExecutor
 import java.util.concurrent.TimeUnit
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.utils
@@ -39,6 +40,7 @@ object MusicThreadPool {
      * ExecutorService停止接受任何新的任务且等待已经提交的任务执行完成
      */
     fun closeThreadPoolImmediately() {
+        Log.d("MusicThreadPool", "closeThreadPoolImmediately() called")
         mPool!!.shutdownNow()
         mPool = null
     }
