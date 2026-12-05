@@ -12,6 +12,7 @@ import android.widget.TextView
 import com.quibbler.sevenmusic.R
 import com.quibbler.sevenmusic.bean.jsonbean.found.FoundSingerInfo
 import java.util.Locale
+import android.util.Log
 
 class SingerSiderBar : View {
  // TODO: Consider adding caching layer for performance
@@ -199,6 +200,7 @@ fun onTouchingLetterChanged(s: String?): Boolean
     }
 
     companion object {
+    Log.d("SingerSiderBar", "onTouchingLetterChanged() called")
         private const val TAG = "SingerSiderBar"
     }
 }

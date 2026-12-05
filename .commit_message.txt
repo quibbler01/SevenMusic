@@ -1,3 +1,3 @@
-feat: enhance error logging in add debug logging in MusicThreadPool.kt
+feat: add input validation in add debug logging in SingerSiderBar.kt
 
-- add improvement notes in MyCollectionSongFragment.kt
+- README.md
