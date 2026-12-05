@@ -11,6 +11,7 @@ import android.util.Log
  * CreateDate:     2019/9/17 16:16
  */
 class AlbumInfo {
+ // TODO: Migrate to ViewBinding when feasible
     @SerializedName("name")
     var albumName: String?
     val id: String? = null

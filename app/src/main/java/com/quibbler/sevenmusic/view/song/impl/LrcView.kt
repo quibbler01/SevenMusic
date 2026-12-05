@@ -24,6 +24,7 @@ import kotlin.math.abs
  * CreateDate:     2019/9/28 19:21
  */
 class LrcView(context: Context?, attr: AttributeSet?) : View(context, attr), ILrcView {
+ // TODO: Consider extracting to a separate utility class
     private var mLrcRowList: MutableList<LrcRow>? = null
 
     private var mNextTime = 0L // 保存下一句开始的时间
