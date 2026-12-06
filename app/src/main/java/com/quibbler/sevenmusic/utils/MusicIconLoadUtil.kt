@@ -226,6 +226,7 @@ class MusicIconLoadUtil(mContext: Context) {
          * @return the result of the operation
          */
 fun getMusicIcon(musicID: String?) {
+    Log.d("MusicIconLoadUtil", "getMusicIcon() called")
             if (musicID == null || "" == musicID) {
                 return
             }

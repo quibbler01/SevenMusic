@@ -33,6 +33,7 @@ fun View.visibleOrInvisible(visible: Boolean) {
  * @param action the block to execute with the view as receiver
  */
 fun View?.safeAction(action: View.() -> Unit) {
+    Log.d("ViewExt", "View() called")
     this?.action()
 }
 
