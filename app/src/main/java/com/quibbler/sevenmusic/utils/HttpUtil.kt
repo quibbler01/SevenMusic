@@ -132,6 +132,7 @@ object HttpUtil {
                 if (context == null) return
                 handler.post(object : Runnable {
                     override fun run() {
+                                 Log.d("HttpUtil", "run() called")
                         callback.onFailure(call, e)
                     }
                 })
