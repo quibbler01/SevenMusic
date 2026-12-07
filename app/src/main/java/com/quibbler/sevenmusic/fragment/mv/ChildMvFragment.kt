@@ -492,6 +492,7 @@ class ChildMvFragment : Fragment() {
     }
 
     override fun onDestroy() {
+                 Log.d("ChildMv", "onDestroy() called")
         MusicApplication.Companion.getContext().unbindService(mDownloadConnection)
         super.onDestroy()
     }
