@@ -1,3 +1,4 @@
-feat: enhance error logging in add debug logging in ChildMvFragment.kt
+refactor: extract repeated logic into helper in add improvement notes in AsyncService.kt
 
+- add debug logging in ChildMvFragment.kt
 - README.md

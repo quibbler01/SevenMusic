@@ -481,6 +481,7 @@ class ChildMvFragment : Fragment() {
     }
 
     override fun onPause() {
+                 Log.d("ChildMv", "onPause() called")
         //保存各video的进度
         mVideoProgressList.clear()
         for (i in mVideoViewList.indices) {

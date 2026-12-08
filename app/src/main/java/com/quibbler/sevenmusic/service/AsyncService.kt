@@ -14,6 +14,7 @@ import com.quibbler.sevenmusic.utils.CheckTools
  * CreateDate:     2019/10/31 10:12
  */
 class AsyncService : IntentService("AsyncService") {
+ // TODO: Review memory usage and optimize if needed
     override fun onHandleIntent(intent: Intent) {
         if (this.lastAsyncTimeStamp >= System.currentTimeMillis() + MAX_ASYNC_INTERVAL) {
             return
