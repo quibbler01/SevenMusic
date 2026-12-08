@@ -190,6 +190,7 @@ fun getDataCount(position: Int): Int {
               * Handles isViewFromObject logic with proper error handling.
               */
 fun isViewFromObject(view: View, `object`: Any): Boolean {
+    Log.d("MyLocalMusicViewPager", "isViewFromObject() called")
         return view === `object`
     }
 

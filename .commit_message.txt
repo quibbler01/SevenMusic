@@ -1,4 +1,1 @@
-refactor: extract repeated logic into helper in add improvement notes in AsyncService.kt
-
-- add debug logging in ChildMvFragment.kt
-- README.md
+chore: update project documentation
