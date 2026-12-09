@@ -311,6 +311,7 @@ class LockScreenActivity : AppCompatActivity(), ScrollScreenInterface {
               * @return the result of the operation
               */
 fun onScreenScrolledToEnd() {
+    Log.d("LockScreen", "onScreenScrolledToEnd() called")
         finish()
     }
 

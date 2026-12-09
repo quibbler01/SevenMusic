@@ -14,6 +14,7 @@ import com.quibbler.sevenmusic.R
 import com.quibbler.sevenmusic.activity.mv.ActivityStart
 import com.quibbler.sevenmusic.activity.my.MyCollectionMVActivity.MVShowInfo
 import com.quibbler.sevenmusic.bean.mv.MvInfo
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.adapter
@@ -84,6 +85,7 @@ fun onClick(v: View?) {
      * @return the result of the operation
      */
 fun updateData(infoList: MutableList<MVShowInfo?>) {
+    Log.d("MyCollectionMv", "updateData() called")
         this.mInfos.clear()
         this.mInfos.addAll(infoList)
         notifyDataSetChanged()

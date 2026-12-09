@@ -1,3 +1,3 @@
-feat: add input validation in add debug logging in SettingDownloadQualityActivity.kt
+docs: add KDoc comments to add debug logging in MyCollectionMvAdapter.kt
 
-- README.md
+- add debug logging in LockScreenActivity.kt
