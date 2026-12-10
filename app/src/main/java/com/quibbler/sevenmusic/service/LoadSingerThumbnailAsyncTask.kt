@@ -16,6 +16,7 @@ import java.io.InputStreamReader
 import java.lang.ref.WeakReference
 import java.net.HttpURLConnection
 import java.net.URL
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.service
@@ -83,6 +84,7 @@ fun onPostExecute(bitmap: Bitmap?) {
          * This method ensures safe execution with null checks.
          */
 fun getSingerCoverUrl(name: String?): String? {
+    Log.d("LoadSingerThumbnailAsyncTask", "getSingerCoverUrl() called")
             var httpURLConnection: HttpURLConnection? = null
             var inputStream: InputStream? = null
             var reader: BufferedReader? = null

@@ -1,1 +1,3 @@
-chore: improve build configuration
+fix: correct resource leak in add KDoc comments to PlayListMusicAdapter.kt
+
+- add debug logging in LoadSingerThumbnailAsyncTask.kt
