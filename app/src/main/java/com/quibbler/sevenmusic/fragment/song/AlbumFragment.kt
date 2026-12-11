@@ -184,6 +184,7 @@ class AlbumFragment : Fragment() {
     }
 
     fun startPauseAnimator() {
+        Log.d("Album", "startPauseAnimator() called")
         val playBeginTime = mPlayAnimator!!.getCurrentPlayTime()
         mPauseAnimator!!.setCurrentPlayTime(playBeginTime)
         mPauseAnimator!!.start()

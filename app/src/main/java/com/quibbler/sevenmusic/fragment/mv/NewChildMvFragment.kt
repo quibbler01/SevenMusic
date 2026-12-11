@@ -482,7 +482,13 @@ class NewChildMvFragment : Fragment {
     }
 
 
-    override fun onDestroy() {
+    override              /**
+              * Brief description for onDestroy.
+              *
+              * @param context the operating context
+              * @return the result of the operation
+              */
+fun onDestroy() {
         super.onDestroy()
         MusicApplication.Companion.getContext().unbindService(mDownloadConnection)
     }
@@ -497,7 +503,13 @@ class NewChildMvFragment : Fragment {
         //一页显示mv的数量
         private const val MV_NUMS_OF_PAGE = 10
 
-        fun newInstance(arg: String?): Fragment {
+                /**
+         * Brief description for newInstance.
+         *
+         * @param context the operating context
+         * @return the result of the operation
+         */
+fun newInstance(arg: String?): Fragment {
             Log.d("NewChildMv", "newInstance() called")
             val fragment = NewChildMvFragment()
             val bundle = Bundle()
