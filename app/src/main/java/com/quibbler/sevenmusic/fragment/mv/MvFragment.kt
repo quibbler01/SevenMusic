@@ -88,6 +88,7 @@ class MvFragment : Fragment() {
              * @return the result of the operation
              */
 fun showNoNetPage() {
+    Log.d("Mv", "showNoNetPage() called")
         mView!!.findViewById<View?>(R.id.mv_nonet_tip).setVisibility(View.VISIBLE)
     }
 
