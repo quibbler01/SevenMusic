@@ -5,6 +5,7 @@ import android.app.IntentService
 import android.content.Intent
 import android.provider.MediaStore
 import com.quibbler.sevenmusic.utils.CheckTools
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.service
@@ -80,6 +81,7 @@ fun asyncCollection() {
              * This method ensures safe execution with null checks.
              */
 fun lastAsyncTimeStamp() {
+    Log.d("AsyncService", "lastAsyncTimeStamp() called")
         val sharedPreferences = getSharedPreferences(NAME, MODE_PRIVATE)
         val editor = sharedPreferences.edit()
         editor.putLong(TAG, System.currentTimeMillis())
