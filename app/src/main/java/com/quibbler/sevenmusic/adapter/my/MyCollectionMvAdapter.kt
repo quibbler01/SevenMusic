@@ -63,6 +63,7 @@ class MyCollectionMvAdapter(context: Context, resource: Int, objects: MutableLis
                       * This method ensures safe execution with null checks.
                       */
 fun onClick(v: View?) {
+    Log.d("MyCollectionMv", "onClick() called")
                 val mvInfo = MvInfo(
                     mInfos.get(position)!!.getId().toInt(),
                     mInfos.get(position)!!.getName(),
