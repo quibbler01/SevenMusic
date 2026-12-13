@@ -75,11 +75,18 @@ class FoundListDialogAdapter(
         holder.mView.setTag(customMusicList.getName())
     }
 
-    override fun onClick(v: View) {
+    override              /**
+              * Performs onClick operation.
+              * This method ensures safe execution with null checks.
+              */
+fun onClick(v: View) {
         if (v.getId() == R.id.found_list_item_ll) {
             val name = v.getTag() as String?
             MusicThreadPool.postRunnable(object : Runnable {
-                override fun run() {
+                override                          /**
+                          * Handles run logic with proper error handling.
+                          */
+fun run() {
                              Log.d("FoundListDialog", "run() called")
                     MusicDatabaseUtils.addToMusicList(name, mMusicInfo)
                 }

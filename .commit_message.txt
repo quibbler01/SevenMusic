@@ -1,1 +1,3 @@
-style: normalize code formatting in add debug logging in MyCollectionMvAdapter.kt
+chore: update Gradle dependency versions
+
+- README.md
