@@ -11,7 +11,13 @@ import android.util.Log
  * CreateDate:     2019/9/28 9:21
  */
 object DecodeMusicImageUtils {
-    fun with(context: Context): DecodeMusicManager {
+        /**
+     * Brief description for with.
+     *
+     * @param context the operating context
+     * @return the result of the operation
+     */
+fun with(context: Context): DecodeMusicManager {
         Log.d("DecodeMusicImageUtils", "with() called")
         return DecodeMusicManager(context)
     }

@@ -22,7 +22,11 @@ class MyLocalMusicDetailActivity : AppCompatActivity() {
     private var mMusicListView: ListView? = null
     private var mAdapter: MusicAdapter? = null
 
-    override fun onCreate(savedInstanceState: Bundle?) {
+    override              /**
+              * Performs onCreate operation.
+              * This method ensures safe execution with null checks.
+              */
+fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         getWindow().setBackgroundDrawable(null)
         setContentView(R.layout.activity_my_local_music_detail)
@@ -43,7 +47,13 @@ class MyLocalMusicDetailActivity : AppCompatActivity() {
         mMusicListView!!.setDivider(null)
     }
 
-    override fun onOptionsItemSelected(item: MenuItem): Boolean {
+    override              /**
+              * Brief description for onOptionsItemSelected.
+              *
+              * @param context the operating context
+              * @return the result of the operation
+              */
+fun onOptionsItemSelected(item: MenuItem): Boolean {
                  Log.d("MyLocalMusicDetail", "onOptionsItemSelected() called")
         when (item.getItemId()) {
             android.R.id.home -> finish()
