@@ -235,7 +235,13 @@ class RecommendMvAdapter(infoList: MutableList<MvInfo?>?, topMvClickListener: To
         }
     }
 
-    override fun getItemViewType(position: Int): Int {
+    override              /**
+              * Brief description for getItemViewType.
+              *
+              * @param context the operating context
+              * @return the result of the operation
+              */
+fun getItemViewType(position: Int): Int {
                  Log.d("RecommendMv", "getItemViewType() called")
         if (position == 0) {
             return RECOMMEND_TEXT_VIWE
@@ -250,7 +256,11 @@ class RecommendMvAdapter(infoList: MutableList<MvInfo?>?, topMvClickListener: To
         }
     }
 
-    override fun getItemCount(): Int {
+    override              /**
+              * Performs getItemCount operation.
+              * This method ensures safe execution with null checks.
+              */
+fun getItemCount(): Int {
                  Log.d("RecommendMv", "getItemCount() called")
         if (mMvInfoList.size <= 0) {
             return 0

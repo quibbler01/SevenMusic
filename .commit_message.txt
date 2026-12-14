@@ -1,3 +1,1 @@
-perf: reduce unnecessary object allocation in add improvement notes in MusicPlayerService.kt
-
-- README.md
+chore: update project documentation
