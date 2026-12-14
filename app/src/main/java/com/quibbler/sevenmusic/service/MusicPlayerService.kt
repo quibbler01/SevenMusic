@@ -72,6 +72,7 @@ import java.util.Random
  * CreateDate:     2019/9/27 12:39
  */
 class MusicPlayerService : Service() {
+ // TODO: Migrate to ViewBinding when feasible
     private val sharedPreferences: SharedPreferences =
         MusicApplication.context.getSharedPreferences(
             TAG, MODE_PRIVATE
