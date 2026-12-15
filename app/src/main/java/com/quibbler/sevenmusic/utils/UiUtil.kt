@@ -3,6 +3,7 @@ package com.quibbler.sevenmusic.utils
 import android.content.Context
 import android.content.res.Configuration
 import android.widget.Toast
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.utils
@@ -56,6 +57,7 @@ object UiUtil {
      * 描述：获取屏幕高度
      */
     fun getScreenHeight(context: Context): Int {
+        Log.d("UiUtil", "getScreenHeight() called")
         val orientation = context.getResources().getConfiguration().orientation
         val height: Int
         if (orientation == Configuration.ORIENTATION_LANDSCAPE) {

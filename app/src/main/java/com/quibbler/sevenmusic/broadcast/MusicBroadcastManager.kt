@@ -5,6 +5,7 @@ import android.content.Intent
 import android.content.IntentFilter
 import androidx.localbroadcastmanager.content.LocalBroadcastManager
 import com.quibbler.sevenmusic.MusicApplication
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.broadcast
@@ -80,6 +81,7 @@ object MusicBroadcastManager {
     }
 
     fun registerMusicBroadcastReceiverForMusicIntent(broadcastReceiver: BroadcastReceiver) {
+        Log.d("MusicBroadcastManager", "registerMusicBroadcastReceiverForMusicIntent() called")
         val intentFilter = IntentFilter()
         intentFilter.addAction(MUSIC_GLOBAL_PLAY)
         intentFilter.addAction(MUSIC_GLOBAL_PAUSE)
