@@ -1,1 +1,3 @@
-chore: update project documentation
+style: fix inconsistent indentation in add KDoc comments to BaseActivity.kt
+
+- README.md

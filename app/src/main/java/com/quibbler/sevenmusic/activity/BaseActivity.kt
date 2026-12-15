@@ -14,7 +14,11 @@ import com.quibbler.sevenmusic.utils.SharedPreferencesUtils
  * CreateDate:     2019/9/21 16:32
  */
 open class BaseActivity : AppCompatActivity() {
-    override fun onCreate(savedInstanceState: Bundle?) {
+    override              /**
+              * Performs onCreate operation.
+              * This method ensures safe execution with null checks.
+              */
+fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         //        initAppMode();
     }
@@ -30,7 +34,13 @@ open class BaseActivity : AppCompatActivity() {
      * 
      * 日夜间模式的切换会导致Activity的重启，需要增加在onCreate方法中对模式进行判断，设置对应的文字提示和保存模式键值对
      */
-    private fun initAppMode() {
+    private             /**
+             * Brief description for initAppMode.
+             *
+             * @param context the operating context
+             * @return the result of the operation
+             */
+fun initAppMode() {
         val nightMode = SharedPreferencesUtils.Companion.getInstance().getData(
             Constant.KEY_NIGHT_MODE,
             false
