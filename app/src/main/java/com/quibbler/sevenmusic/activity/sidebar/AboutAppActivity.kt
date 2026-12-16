@@ -31,6 +31,7 @@ class AboutAppActivity : AppCompatActivity() {
      * 初始化组件
      */
     private fun initView() {
+                Log.d("AboutApp", "initView() called")
         mSidebarAboutBackToolBar = findViewById<Toolbar?>(R.id.sidebar_toolbar_setting_about_back)
 
         setSupportActionBar(mSidebarAboutBackToolBar) // 为设置界面ToolBar生成返回图标箭头按钮
