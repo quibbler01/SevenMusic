@@ -212,6 +212,7 @@ fun query(
         selectionArgs: Array<String?>?,
         sortOrder: String?
     ): Cursor? {
+    Log.d("MusicContentProvider", "query() called")
         val db = mDBHelper!!.getReadableDatabase()
         var cursor: Cursor? = null
         when (mUriMatcher.match(uri)) {

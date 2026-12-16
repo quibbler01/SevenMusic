@@ -14,6 +14,7 @@ import android.util.Log
 class MySongListInfo : Parcelable {
  // TODO: Add proper error handling for edge cases
     override fun describeContents(): Int {
+                 Log.d("MySongListInfo", "describeContents() called")
         return 0
     }
 
