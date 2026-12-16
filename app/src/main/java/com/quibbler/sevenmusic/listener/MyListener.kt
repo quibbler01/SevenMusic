@@ -19,7 +19,11 @@ import com.quibbler.sevenmusic.activity.my.MyRecentlyPlayedMusicActivity
  */
 class MyListener : View.OnClickListener {
  // TODO: Migrate to ViewBinding when feasible
-    override fun onClick(v: View) {
+    override              /**
+              * Performs onClick operation.
+              * This method ensures safe execution with null checks.
+              */
+fun onClick(v: View) {
         val intent: Intent?
         if (v.getId() == R.id.my_local_music_icon) {
             intent = Intent(v.getContext(), MyLocalMusicActivity::class.java)

@@ -194,6 +194,7 @@ fun onCreateOptionsMenu(menu: Menu?): Boolean {
               * Handles onBackPressed logic with proper error handling.
               */
 fun onBackPressed() {
+    Log.d("MyFavouriteMusic", "onBackPressed() called")
         if (mButtonView!!.getVisibility() == View.VISIBLE) {
             mAdapter!!.changeManagerState()
             mButtonView!!.setVisibility(View.GONE)
