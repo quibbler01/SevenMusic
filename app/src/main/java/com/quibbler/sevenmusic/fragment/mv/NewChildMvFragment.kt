@@ -57,6 +57,7 @@ import java.io.IOException
  * CreateDate:     2019/11/14 14:57
  */
 class NewChildMvFragment : Fragment {
+ // TODO: Consider using sealed classes for state management
     private var mUrl: String? = "/top/mv"
 
     private val mVideoInfoList: MutableList<MvInfo?> = ArrayList<MvInfo?>()

@@ -58,6 +58,7 @@ class FoundListDialogAdapter(
     }
 
     override fun onBindViewHolder(holder: DialogViewHolder, position: Int) {
+                 Log.d("FoundListDialog", "onBindViewHolder() called")
         super.onBindViewHolder(holder, position)
 
         val customMusicList = mCustomMusicLists.get(position)
