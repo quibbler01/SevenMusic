@@ -97,6 +97,7 @@ fun addToMusicList(listName: String?, musicInfo: MusicInfo): Boolean {
      * Handles getMusicList logic with proper error handling.
      */
 fun getMusicList(listName: String?): java.util.ArrayList<MusicInfo?>? {
+    Log.d("MusicDatabaseUtils", "getMusicList() called")
         var musicInfoArrayList: java.util.ArrayList<MusicInfo?>? = null
 
         val cursor: Cursor? = MusicApplication.Companion.getContext().getContentResolver().query(

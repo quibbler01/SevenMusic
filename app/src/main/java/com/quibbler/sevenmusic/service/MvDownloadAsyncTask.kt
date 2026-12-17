@@ -21,6 +21,7 @@ import android.util.Log
  */
 class MvDownloadAsyncTask(mMvDownloadListener: MvDownloadListener) :
     AsyncTask<String?, Int?, Int?>() {
+ // TODO: Consider migrating to coroutines for async operations
     private var mIsPaused = false
     private var mIsCanceled = false
     private var mLastProgress = 0
