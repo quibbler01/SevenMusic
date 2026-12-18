@@ -1,3 +1,1 @@
-refactor: reduce code duplication in add debug logging in ScanCaptureActivity.kt
-
-- README.md
+style: normalize code formatting in add DateTimeExt.kt
