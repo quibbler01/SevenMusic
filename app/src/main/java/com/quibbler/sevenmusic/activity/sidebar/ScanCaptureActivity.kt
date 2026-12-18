@@ -113,6 +113,7 @@ class ScanCaptureActivity : AppCompatActivity(), View.OnClickListener {
         }
 
         override fun onAnalyzeFailed() {
+                     Log.d("ScanCapture", "onAnalyzeFailed() called")
         }
     }
 
