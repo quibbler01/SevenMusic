@@ -229,6 +229,7 @@ class RecommendMvAdapter(infoList: MutableList<MvInfo?>?, topMvClickListener: To
             })
             viewHolder.mMoreButton.setOnClickListener(object : View.OnClickListener {
                 override fun onClick(v: View?) {
+                             Log.d("RecommendMv", "onClick() called")
                     mTopMvClickListener!!.onClickMoreButton(mvInfo)
                 }
             })

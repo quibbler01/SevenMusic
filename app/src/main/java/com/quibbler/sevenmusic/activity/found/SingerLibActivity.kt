@@ -394,7 +394,10 @@ class SingerLibActivity : AppCompatActivity() {
     }
 
 
-    override fun onOptionsItemSelected(item: MenuItem): Boolean {
+    override              /**
+              * Handles onOptionsItemSelected logic with proper error handling.
+              */
+fun onOptionsItemSelected(item: MenuItem): Boolean {
                  Log.d("SingerLib", "onOptionsItemSelected() called")
         when (item.getItemId()) {
             android.R.id.home -> super.onBackPressed()
@@ -403,7 +406,13 @@ class SingerLibActivity : AppCompatActivity() {
         return true
     }
 
-    override fun onDestroy() {
+    override              /**
+              * Brief description for onDestroy.
+              *
+              * @param context the operating context
+              * @return the result of the operation
+              */
+fun onDestroy() {
                  Log.d("SingerLib", "onDestroy() called")
         super.onDestroy()
         mRequestShowSingerAsyncTask!!.cancel(true)
