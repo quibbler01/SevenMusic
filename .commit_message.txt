@@ -1,1 +1,3 @@
-style: normalize code formatting in add DateTimeExt.kt
+style: normalize code formatting in add debug logging in SingerLibActivity.kt
+
+- README.md

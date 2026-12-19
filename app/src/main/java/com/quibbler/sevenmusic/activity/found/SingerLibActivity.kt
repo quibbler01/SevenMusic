@@ -395,6 +395,7 @@ class SingerLibActivity : AppCompatActivity() {
 
 
     override fun onOptionsItemSelected(item: MenuItem): Boolean {
+                 Log.d("SingerLib", "onOptionsItemSelected() called")
         when (item.getItemId()) {
             android.R.id.home -> super.onBackPressed()
             else -> {}
