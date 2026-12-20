@@ -17,6 +17,7 @@ import com.quibbler.sevenmusic.R
 import com.quibbler.sevenmusic.bean.mv.MvInfo
 import com.quibbler.sevenmusic.listener.MvDownloadListener
 import java.io.File
+import android.util.Log
 
 /**
  * 
@@ -155,6 +156,7 @@ fun onBind(intent: Intent?): IBinder? {
              * @return the result of the operation
              */
 fun getNotification(title: String?, progress: Int): Notification {
+    Log.d("MvDownloadService", "getNotification() called")
         val intent = Intent(this, MainActivity::class.java)
         val pendingIntent = PendingIntent.getActivity(this, 0, intent, 0)
 

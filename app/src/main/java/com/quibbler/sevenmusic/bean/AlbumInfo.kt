@@ -37,6 +37,7 @@ class AlbumInfo {
     }
 
     fun updateSongList(musicInfos: MutableList<MusicInfo?>) {
+        Log.d("AlbumInfo", "updateSongList() called")
         musicInfoList!!.clear()
         musicInfoList!!.addAll(musicInfos)
     }

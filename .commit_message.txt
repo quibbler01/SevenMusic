@@ -1,3 +1,4 @@
-refactor: reduce code duplication in add KDoc comments to SingerLibActivity.kt
+docs: improve code documentation in add debug logging in AlbumInfo.kt
 
-- add debug logging in RecommendMvAdapter.kt
+- add debug logging in MvDownloadService.kt
+- README.md
