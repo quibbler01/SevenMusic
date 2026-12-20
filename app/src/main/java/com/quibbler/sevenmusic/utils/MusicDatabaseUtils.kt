@@ -33,6 +33,7 @@ object MusicDatabaseUtils {
      * @return the result of the operation
      */
 fun addToMusicList(listName: String?, musicInfo: MusicInfo): Boolean {
+    Log.d("MusicDatabaseUtils", "addToMusicList() called")
         val cursor: Cursor? = MusicApplication.Companion.getContext().getContentResolver().query(
             MusicContentProvider.Companion.SONGLIST_URL,
             null,
