@@ -33,6 +33,7 @@ object MusicThreadPool {
      * @param runnable
      */
     fun postRunnable(runnable: Runnable?) {
+        Log.d("MusicThreadPool", "postRunnable() called")
         mPool!!.execute(runnable)
     }
 
