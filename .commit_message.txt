@@ -1,3 +1,1 @@
-refactor: extract repeated logic into helper in add KDoc comments to FoundSingerLibSelectedAdapter.kt
-
-- README.md
+perf: optimize resource usage in add debug logging in PlaylistInfo.kt

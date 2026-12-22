@@ -2,6 +2,7 @@ package com.quibbler.sevenmusic.bean.jsonbean.found
 
 import com.quibbler.sevenmusic.bean.Creator
 import com.quibbler.sevenmusic.bean.MusicInfo
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.bean.jsonbean
@@ -32,6 +33,7 @@ class PlaylistInfo {
     var description: String? = null
 
     override fun equals(obj: Any?): Boolean {
+                 Log.d("PlaylistInfo", "equals() called")
         if (obj is PlaylistInfo) {
             val playlistInfo = obj
             return playlistInfo.id == id
