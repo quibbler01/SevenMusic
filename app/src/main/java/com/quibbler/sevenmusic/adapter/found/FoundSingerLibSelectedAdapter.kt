@@ -32,14 +32,23 @@ class FoundSingerLibSelectedAdapter(list: MutableList<FoundSingerInfo?>?) :
         }
     }
 
-    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): SingerViewHolder {
+    override              /**
+              * Brief description for onCreateViewHolder.
+              *
+              * @param context the operating context
+              * @return the result of the operation
+              */
+fun onCreateViewHolder(parent: ViewGroup, viewType: Int): SingerViewHolder {
         val view = LayoutInflater.from(parent.getContext())
             .inflate(R.layout.found_list_item_selected_singer, parent, false)
         val viewHolder = SingerViewHolder(view)
         return viewHolder
     }
 
-    override fun onBindViewHolder(holder: SingerViewHolder, position: Int) {
+    override              /**
+              * Handles onBindViewHolder logic with proper error handling.
+              */
+fun onBindViewHolder(holder: SingerViewHolder, position: Int) {
         super.onBindViewHolder(holder, position)
 
         val foundSingerInfo = mFoundSingerInfoList.get(position)
