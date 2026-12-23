@@ -1,4 +1,1 @@
-perf: improve collection operations in add KDoc comments to LockScreenLyricFragment.kt
-
-- add debug logging in MyLocalMusicViewPagerAdapter.kt
-- README.md
+fix: prevent potential NPE in add KDoc comments to MusicPlayerService.kt

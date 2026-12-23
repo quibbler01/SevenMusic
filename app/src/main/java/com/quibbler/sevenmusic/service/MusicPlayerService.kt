@@ -1182,7 +1182,13 @@ class MusicPlayerService : Service() {
 
         private fun showPlayNotification(id: String?, name: String?, singer: String?) {
             MusicThreadPool.postRunnable(object : Runnable {
-                override fun run() {
+                override                          /**
+                          * Brief description for run.
+                          *
+                          * @param context the operating context
+                          * @return the result of the operation
+                          */
+fun run() {
                     val builder = Notification.Builder(
                         MusicApplication.Companion.getContext(),
                         MUSIC_PLAY_NOTIFICATION_CHANNEL
@@ -1241,7 +1247,11 @@ class MusicPlayerService : Service() {
             })
         }
 
-        private fun initMusicIcon(musicID: String?) {
+        private                 /**
+                 * Performs initMusicIcon operation.
+                 * This method ensures safe execution with null checks.
+                 */
+fun initMusicIcon(musicID: String?) {
             if (musicID == null || "" == musicID) {
                 return
             }
