@@ -183,6 +183,7 @@ fun getDataCount(position: Int): Int {
     }
 
     override fun getCount(): Int {
+                 Log.d("MyLocalMusicViewPager", "getCount() called")
         return titles!!.size
     }
 

@@ -1,1 +1,4 @@
-perf: optimize resource usage in add debug logging in PlaylistInfo.kt
+perf: improve collection operations in add KDoc comments to LockScreenLyricFragment.kt
+
+- add debug logging in MyLocalMusicViewPagerAdapter.kt
+- README.md

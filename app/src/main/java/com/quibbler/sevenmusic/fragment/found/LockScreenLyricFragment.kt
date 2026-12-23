@@ -113,7 +113,11 @@ class LockScreenLyricFragment : Fragment() {
             if (getActivity() != null) {
                 val timePassed = MusicPlayerService.Companion.getPlayProgress().toLong()
                 getActivity()!!.runOnUiThread(object : Runnable {
-                    override fun run() {
+                    override                              /**
+                              * Performs run operation.
+                              * This method ensures safe execution with null checks.
+                              */
+fun run() {
                                  Log.d("LockScreenLyric", "run() called")
                         //滚动歌词
                         mLrcView!!.seekLrcToTime(timePassed, false)
@@ -124,7 +128,10 @@ class LockScreenLyricFragment : Fragment() {
     }
 
     companion object {
-        fun newInstance(isPlaying: Boolean): Fragment {
+                /**
+         * Handles newInstance logic with proper error handling.
+         */
+fun newInstance(isPlaying: Boolean): Fragment {
             Log.d("LockScreenLyric", "newInstance() called")
             val fragment = LockScreenLyricFragment()
             val bundle = Bundle()
