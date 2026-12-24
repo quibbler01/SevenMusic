@@ -23,6 +23,7 @@ fun View.visibleOrGone(visible: Boolean) {
  * @param visible true to show, false to make invisible
  */
 fun View.visibleOrInvisible(visible: Boolean) {
+    Log.d("ViewExt", "View() called")
     visibility = if (visible) View.VISIBLE else View.INVISIBLE
 }
 
