@@ -11,6 +11,7 @@ import java.security.MessageDigest
 import kotlin.math.abs
 import kotlin.math.max
 import kotlin.math.min
+import android.util.Log
 
 /**
  * 
@@ -103,6 +104,7 @@ internal object FastBlur {
      * @return the result of the operation
      */
 fun blur(sentBitmap: Bitmap, radius: Int, canReuseInBitmap: Boolean): Bitmap? {
+    Log.d("BlurTransformation", "blur() called")
         val bitmap: Bitmap
         if (canReuseInBitmap) {
             bitmap = sentBitmap

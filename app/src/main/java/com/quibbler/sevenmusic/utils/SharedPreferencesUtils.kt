@@ -119,6 +119,7 @@ class SharedPreferencesUtils(context: Context) {
          * 描述：全部清除文件中的内容
          */
         fun clearSharedPreferences() {
+            Log.d("SharedPreferencesUtils", "clearSharedPreferences() called")
             val editor: SharedPreferences.Editor = mSharedPreferences.edit()
             editor.clear().commit()
         }
