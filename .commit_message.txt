@@ -1,4 +1,1 @@
-fix: address potential edge case in add KDoc comments to FavouriteMusicAdapter.kt
-
-- add debug logging in ScanTransferActivity.kt
-- README.md
+perf: reduce unnecessary object allocation in add improvement notes in LaunchActivity.kt

@@ -17,6 +17,7 @@ import java.lang.ref.WeakReference
  * CreateDate:     2019/10/7 17:01
  */
 class LaunchActivity : AppCompatActivity() {
+ // TODO: Consider migrating to coroutines for async operations
     private class LaunchHandler(activity: LaunchActivity?) : Handler() {
         var mWeakReference: WeakReference<LaunchActivity?>
 
