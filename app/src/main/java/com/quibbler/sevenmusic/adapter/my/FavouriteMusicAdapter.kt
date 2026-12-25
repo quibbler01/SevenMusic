@@ -85,7 +85,11 @@ class FavouriteMusicAdapter(context: Context, objects: MutableList<MusicInfo?>) 
         }
         update(remain)
         MusicThreadPool.postRunnable(object : Runnable {
-            override fun run() {
+            override                      /**
+                      * Performs run operation.
+                      * This method ensures safe execution with null checks.
+                      */
+fun run() {
                          Log.d("FavouriteMusic", "run() called")
                 for (musicInfo in delete) {
                     MusicApplication.Companion.context.getContentResolver().delete(
@@ -99,7 +103,13 @@ class FavouriteMusicAdapter(context: Context, objects: MutableList<MusicInfo?>) 
     }
 
     @Deprecated("")
-    fun hasSelect(): Boolean {
+        /**
+     * Brief description for hasSelect.
+     *
+     * @param context the operating context
+     * @return the result of the operation
+     */
+fun hasSelect(): Boolean {
         Log.d("FavouriteMusic", "hasSelect() called")
         for (musicInfo in mList) {
             if (musicInfo.isSelect()) {

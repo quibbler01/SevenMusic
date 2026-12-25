@@ -1,3 +1,4 @@
-feat: add defensive copy for mutable state in add debug logging in BlurTransformation.kt
+fix: address potential edge case in add KDoc comments to FavouriteMusicAdapter.kt
 
-- add debug logging in SharedPreferencesUtils.kt
+- add debug logging in ScanTransferActivity.kt
+- README.md

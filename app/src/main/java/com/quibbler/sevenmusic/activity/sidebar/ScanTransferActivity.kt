@@ -59,6 +59,7 @@ class ScanTransferActivity : AppCompatActivity() {
                     ResUtil.getString(R.string.str_dialog_btn_sure),
                     object : DialogInterface.OnClickListener {
                         override fun onClick(dialog: DialogInterface?, which: Int) {
+                                     Log.d("ScanTransfer", "onClick() called")
                             finish()
                         }
                     }).create().show()
