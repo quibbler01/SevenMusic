@@ -58,6 +58,7 @@ class FoundCustomButton : LinearLayout {
      * @param str
      */
     fun setText(str: String?) {
+        Log.d("FoundCustomButton", "setText() called")
         mTextView!!.setText(str)
     }
 

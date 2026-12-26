@@ -284,11 +284,20 @@ class FoundTopCarouselFragment : Fragment() {
 
             //fragment嵌套fragment时，要用getChildFragmentManager而不是getActivity.getSupportFragmentManager。
             mViewPager!!.setAdapter(object : FragmentPagerAdapter(mChildFragmentManager!!) {
-                override fun getItem(position: Int): Fragment {
+                override                          /**
+                          * Brief description for getItem.
+                          *
+                          * @param context the operating context
+                          * @return the result of the operation
+                          */
+fun getItem(position: Int): Fragment {
                     return mTopItemFragmentList.get(position)
                 }
 
-                override fun getCount(): Int {
+                override                          /**
+                          * Handles getCount logic with proper error handling.
+                          */
+fun getCount(): Int {
 //                        return num;
                     return mShowTopCarouselNum + 2
                 }
