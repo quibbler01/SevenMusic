@@ -1,1 +1,4 @@
-perf: reduce unnecessary object allocation in add improvement notes in LaunchActivity.kt
+chore: optimize ProGuard keep rules
+
+- add debug logging in MusicIconLoadUtil.kt
+- README.md

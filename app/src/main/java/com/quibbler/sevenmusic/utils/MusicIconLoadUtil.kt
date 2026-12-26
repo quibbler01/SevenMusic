@@ -197,6 +197,7 @@ class MusicIconLoadUtil(mContext: Context) {
         fun saveBitmapToCache(bitmap: Bitmap, dirPath: String, name: String?) {
             MusicThreadPool.postRunnable(object : Runnable {
                 override fun run() {
+                             Log.d("MusicIconLoadUtil", "run() called")
                     val dir = File(dirPath)
                     if (!dir.exists()) {
                         dir.mkdirs()

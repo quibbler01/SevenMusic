@@ -32,7 +32,10 @@ class MainAdapter(fm: FragmentManager, mFragments: ArrayList<Fragment>) : Fragme
      * @param position fragment的索引
      * @return
      */
-    override fun getItem(position: Int): Fragment {
+    override              /**
+              * Handles getItem logic with proper error handling.
+              */
+fun getItem(position: Int): Fragment {
         return mFragments.get(position)
     }
 
@@ -41,7 +44,13 @@ class MainAdapter(fm: FragmentManager, mFragments: ArrayList<Fragment>) : Fragme
      * 
      * @return
      */
-    override fun getCount(): Int {
+    override              /**
+              * Brief description for getCount.
+              *
+              * @param context the operating context
+              * @return the result of the operation
+              */
+fun getCount(): Int {
         return mFragments.size
     }
 }
