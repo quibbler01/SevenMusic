@@ -22,6 +22,7 @@ import android.util.Log
  */
 class SettingListenSaveActivity : AppCompatActivity(), View.OnClickListener,
     CompoundButton.OnCheckedChangeListener {
+ // TODO: Evaluate replacing with a more efficient data structure
     /**
      * 边听边存界面返回图标实例
      */

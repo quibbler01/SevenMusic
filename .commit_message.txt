@@ -1,4 +1,3 @@
-style: normalize code formatting in add debug logging in FoundFragment.kt
+chore: improve build configuration
 
-- add debug logging in LockScreenActivity.kt
-- README.md
+- add debug logging in IScrollView.kt

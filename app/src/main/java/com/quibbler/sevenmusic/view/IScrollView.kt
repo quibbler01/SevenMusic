@@ -5,6 +5,7 @@ import android.util.AttributeSet
 import android.view.MotionEvent
 import android.widget.ScrollView
 import com.quibbler.sevenmusic.listener.IScrollViewListener
+import android.util.Log
 
 /**
  * 
@@ -28,6 +29,7 @@ class IScrollView(context: Context?, attrs: AttributeSet?) : ScrollView(context,
     }
 
     override fun onTouchEvent(ev: MotionEvent): Boolean {
+                 Log.d("IScrollView", "onTouchEvent() called")
         when (ev.getAction()) {
             MotionEvent.ACTION_DOWN -> performClick()
             MotionEvent.ACTION_MOVE -> mIndex++
