@@ -296,6 +296,7 @@ class LockScreenActivity : AppCompatActivity(), ScrollScreenInterface {
     }
 
     private fun initLyricFragment() {
+                Log.d("LockScreen", "initLyricFragment() called")
         val fragmentManager = getSupportFragmentManager()
         val transaction = fragmentManager.beginTransaction()
         mLyricFragment =

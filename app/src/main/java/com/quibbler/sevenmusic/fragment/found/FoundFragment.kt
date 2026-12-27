@@ -348,6 +348,7 @@ fun doInBackground(vararg voids: Void?): MutableList<MvInfo?>? {
                   * Handles onPostExecute logic with proper error handling.
                   */
 fun onPostExecute(MvInfoList: MutableList<MvInfo?>?) {
+    Log.d("Found", "onPostExecute() called")
             super.onPostExecute(MvInfoList)
             //只显示前三个视频
             if (MvInfoList == null) {

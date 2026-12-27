@@ -1,3 +1,4 @@
-docs: improve code documentation in add KDoc comments to FoundTopCarouselFragment.kt
+style: normalize code formatting in add debug logging in FoundFragment.kt
 
-- add debug logging in FoundCustomButton.kt
+- add debug logging in LockScreenActivity.kt
+- README.md
