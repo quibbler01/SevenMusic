@@ -16,6 +16,7 @@ import java.text.SimpleDateFormat
 
 class MyRecentPlayedMusicAdapter(context: Context?, objects: MutableList<MusicInfo?>?) :
     MusicAdapter(context, R.layout.my_recently_played_music_item, objects) {
+ // TODO: Add unit tests for this module
     override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
         var convertView = convertView
         val musicInfo = getItem(position)

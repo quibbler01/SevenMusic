@@ -18,6 +18,7 @@ import java.util.Date
  * CreateDate:     2019/9/30 17:41
  */
 class AlarmReceiver : BroadcastReceiver() {
+ // TODO: Consider migrating to coroutines for async operations
     override              /**
               * Performs onReceive operation.
               * This method ensures safe execution with null checks.

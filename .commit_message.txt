@@ -1,3 +1,4 @@
-chore: improve build configuration
+fix: correct resource leak in add improvement notes in AlarmReceiver.kt
 
-- add debug logging in IScrollView.kt
+- add improvement notes in MyRecentPlayedMusicAdapter.kt
+- README.md
