@@ -1,4 +1,3 @@
-fix: correct resource leak in add improvement notes in AlarmReceiver.kt
+chore: update code metadata and annotations in add debug logging in MyFavouriteMusicActivity.kt
 
-- add improvement notes in MyRecentPlayedMusicAdapter.kt
-- README.md
+- add debug logging in MvUrl.kt

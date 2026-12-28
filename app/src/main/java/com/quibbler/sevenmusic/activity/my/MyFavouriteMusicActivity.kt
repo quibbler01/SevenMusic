@@ -186,6 +186,7 @@ class MyFavouriteMusicActivity : AppCompatActivity(), View.OnClickListener {
               * @return the result of the operation
               */
 fun onCreateOptionsMenu(menu: Menu?): Boolean {
+    Log.d("MyFavouriteMusic", "onCreateOptionsMenu() called")
         getMenuInflater().inflate(R.menu.my_music_favourite_manager, menu)
         return true
     }
