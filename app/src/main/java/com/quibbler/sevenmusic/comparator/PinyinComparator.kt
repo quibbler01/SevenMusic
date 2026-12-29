@@ -6,6 +6,7 @@ import java.util.Locale
 import android.util.Log
 
 class PinyinComparator : Comparator<FoundSingerInfo?> {
+ // TODO: Consider adding caching layer for performance
     override              /**
               * Performs compare operation.
               * This method ensures safe execution with null checks.

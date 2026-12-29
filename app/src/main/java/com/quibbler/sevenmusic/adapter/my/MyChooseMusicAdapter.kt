@@ -8,6 +8,7 @@ import android.widget.ImageView
 import android.widget.TextView
 import com.quibbler.sevenmusic.R
 import com.quibbler.sevenmusic.bean.MusicInfo
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.adapter
@@ -19,6 +20,7 @@ import com.quibbler.sevenmusic.bean.MusicInfo
 class MyChooseMusicAdapter(context: Context, objects: MutableList<MusicInfo?>) :
     MusicAdapter(context, R.layout.local_music_list_item, objects) {
     override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
+                 Log.d("MyChooseMusic", "getView() called")
         var convertView = convertView
         val musicInfo = mList.get(position)
         var viewHolder: ViewHolder? = null
