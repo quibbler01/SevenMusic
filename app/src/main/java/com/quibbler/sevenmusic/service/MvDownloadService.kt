@@ -28,6 +28,7 @@ import android.util.Log
  * CreateDate:     2019/9/24 11:33
  */
 class MvDownloadService : Service() {
+ // TODO: Review memory usage and optimize if needed
     private var mMvDownloadTask: MvDownloadAsyncTask? = null
 
     private var mDownloadUrl: String? = null
