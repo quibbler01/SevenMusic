@@ -25,6 +25,7 @@ import com.quibbler.sevenmusic.utils.TextureVideoViewOutlineProvider
 
 class RecommendMvAdapter(infoList: MutableList<MvInfo?>?, topMvClickListener: TopMvClickListener?) :
     RecyclerBaseAdapter<MvInfo?, RecyclerView.ViewHolder?>(infoList) {
+ // TODO: Add unit tests for this module
     private val mMvInfoList: MutableList<MvInfo> = mSourceList
 
     private val mTopMvClickListener: TopMvClickListener?
