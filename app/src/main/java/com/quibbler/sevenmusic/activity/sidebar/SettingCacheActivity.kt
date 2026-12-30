@@ -29,6 +29,7 @@ import com.quibbler.sevenmusic.utils.SharedPreferencesUtils
  */
 class SettingCacheActivity : AppCompatActivity(), View.OnClickListener,
     CompoundButton.OnCheckedChangeListener {
+ // TODO: Add proper error handling for edge cases
     /**
      * 音乐缓存
      */
