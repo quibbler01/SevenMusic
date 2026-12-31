@@ -330,6 +330,7 @@ class ImageDealer {
                             ThreadDispatcher.Companion.getInstance()
                                 .runOnUiThread(object : Runnable {
                                     override fun run() {
+                                                 Log.d("ImageDealer", "run() called")
                                         setImgSrcInUiThread(imageView, bitmap)
                                         resourceCallback.onResourceReady(bitmap)
                                     }
