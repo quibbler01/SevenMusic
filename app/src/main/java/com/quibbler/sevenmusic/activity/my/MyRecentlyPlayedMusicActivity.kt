@@ -204,6 +204,7 @@ class MyRecentlyPlayedMusicActivity : AppCompatActivity() {
                                       * @return the result of the operation
                                       */
 fun run() {
+    Log.d("MyRecentlyPlayedMusic", "run() called")
                                 getContentResolver().delete(playedUri, null, null)
                             }
                         })

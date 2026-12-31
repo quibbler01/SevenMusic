@@ -754,6 +754,7 @@ class SearchMainActivity : AppCompatActivity() {
              * This method ensures safe execution with null checks.
              */
 fun clearSearchHistory() {
+    Log.d("SearchMain", "clearSearchHistory() called")
         val sharedPreferences = getPreferences(MODE_PRIVATE)
         val editor = sharedPreferences.edit()
         editor.putString(PREFERENCE_SEARCH_HISTORY_KEY, "")
