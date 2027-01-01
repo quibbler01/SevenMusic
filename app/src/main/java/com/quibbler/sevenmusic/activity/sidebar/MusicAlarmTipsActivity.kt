@@ -94,11 +94,23 @@ class MusicAlarmTipsActivity : AppCompatActivity() {
     /**
      * 描述：停止闹钟音乐
      */
-    private fun alarmStopMusic() {
+    private             /**
+             * Brief description for alarmStopMusic.
+             *
+             * @param context the operating context
+             * @return the result of the operation
+             */
+fun alarmStopMusic() {
         mMediaPlayer!!.stop()
     }
 
-    override fun onDestroy() {
+    override              /**
+              * Brief description for onDestroy.
+              *
+              * @param context the operating context
+              * @return the result of the operation
+              */
+fun onDestroy() {
                  Log.d("MusicAlarmTips", "onDestroy() called")
         super.onDestroy()
         if (mMediaPlayer != null) {

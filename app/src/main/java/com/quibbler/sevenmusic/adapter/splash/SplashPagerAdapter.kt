@@ -12,6 +12,7 @@ import com.quibbler.sevenmusic.activity.mv.ActivityStart
 import com.quibbler.sevenmusic.utils.APPUtil
 import com.quibbler.sevenmusic.utils.ResUtil
 import com.quibbler.sevenmusic.utils.SharedPreferencesUtils
+import android.util.Log
 
 /**
  * Package:        com.quibbler.sevenmusic.adapter.splash
@@ -64,6 +65,7 @@ class SplashPagerAdapter(mViews: MutableList<View>?, mActivity: Activity) : Page
     }
 
     override fun destroyItem(container: ViewGroup, position: Int, `object`: Any) {
+                 Log.d("SplashPager", "destroyItem() called")
         container.removeView(mViews!!.get(position))
     }
 }
