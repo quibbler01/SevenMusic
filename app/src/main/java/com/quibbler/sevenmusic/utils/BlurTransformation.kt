@@ -83,6 +83,7 @@ class BlurTransformation @JvmOverloads constructor(
               * @return the result of the operation
               */
 fun updateDiskCacheKey(messageDigest: MessageDigest) {
+    Log.d("BlurTransformation", "updateDiskCacheKey() called")
         messageDigest.update((ID + mRadius + mSampling).toByteArray(CHARSET))
     }
 
