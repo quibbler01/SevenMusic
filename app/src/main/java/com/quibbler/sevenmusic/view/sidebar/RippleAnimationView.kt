@@ -169,6 +169,7 @@ class RippleAnimationView : RelativeLayout {
      * 描述：开始动画
      */
     fun startRippleAnimation() {
+        Log.d("RippleAnimationView", "startRippleAnimation() called")
         if (!this.isRippleRunning) {
             for (rippleCircleView in mRippleViewList) {
                 rippleCircleView.setVisibility(VISIBLE)
